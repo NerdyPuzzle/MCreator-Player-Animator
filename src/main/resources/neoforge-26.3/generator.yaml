@@ -21,3 +21,7 @@ base_templates:
     name: "@SRCROOT/@BASEPACKAGEPATH/mixin/FirstPersonHandsAndItemsRendererMixin.java"
   - template: firstperson/level_extractor_mixin.java.ftl
     name: "@SRCROOT/@BASEPACKAGEPATH/mixin/LevelExtractorMixin.java"
+  - template: modbase/mixin.json.ftl
+    writer: json
+    name: "@RESROOT/@modid.mixins.json"
+    _merge_policy: override_all
